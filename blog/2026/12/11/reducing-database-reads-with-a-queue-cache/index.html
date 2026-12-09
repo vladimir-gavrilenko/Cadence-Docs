@@ -25,8 +25,8 @@
 <link rel="preload" href="https://d1a3f4spazzrp4.cloudfront.net/dotcom-assets/fonts/UberMoveText-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 <link rel="preload" href="https://d1a3f4spazzrp4.cloudfront.net/dotcom-assets/fonts/UberMoveText-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
 <link rel="preload" href="https://d1a3f4spazzrp4.cloudfront.net/dotcom-assets/fonts/UberMoveText-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"><link rel="stylesheet" href="/Cadence-Docs/assets/css/styles.dff053aa.css">
-<script src="/Cadence-Docs/assets/js/runtime~main.2fffb2b4.js" defer="defer"></script>
-<script src="/Cadence-Docs/assets/js/main.17cd409e.js" defer="defer"></script>
+<script src="/Cadence-Docs/assets/js/runtime~main.c3439365.js" defer="defer"></script>
+<script src="/Cadence-Docs/assets/js/main.7ca0dc72.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -67,7 +67,7 @@
 <p>The chart below shows the effect in one of our largest production clusters.</p>
 <figure class="blog-figure"><p><img decoding="async" loading="lazy" alt="Enabling the cache in one of our largest production clusters: reads dropped 61%, all requests 26%, and Cassandra CPU 14%, while writes didn&amp;#39;t change" src="/Cadence-Docs/assets/images/cache-on-results-9169280749a9d708bbe324ad6fa3d29c.png" width="2400" height="1610" class="img_ev3q"></p><figcaption>Figure 6: Cassandra requests and CPU in one of our largest production clusters before and after we enabled the cache.</figcaption></figure>
 <p>Fewer requests are valuable by themselves, in addition to the CPU savings. Every request has an overhead on the network, on Cassandra and on the history host, and fewer reads leave more room under the persistence rate limits and in the database capacity.</p>
-<p>Starting with Cadence v1.4.5, History Queue v2 and both caches are enabled by default.</p>
+<p>Starting with Cadence v1.4.5, History Queue v2 and both caches are enabled by default. See <a class="" href="/Cadence-Docs/docs/operation-guide/domain-isolation/#queue-cache">Queue Cache</a> for the cache settings.</p>
 <hr>
 <ul>
 <li class=""><strong>Ask a question</strong> - <a href="https://inviter.co/cncf" target="_blank" rel="noopener noreferrer" class="">#cadence-users on CNCF Slack</a></li>
